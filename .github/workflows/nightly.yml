@@ -87,7 +87,7 @@ jobs:
     runs-on: ubuntu-24.04-arm
     env:
       TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
-      TAURI_SIGNING_PRIVATE_KEY_PASSWORD: 'tauri2026'
+      TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
       # linuxdeploy/appimagetool need FUSE; extract-and-run avoids requiring a
       # FUSE mount on the CI runner.
       APPIMAGE_EXTRACT_AND_RUN: 1
