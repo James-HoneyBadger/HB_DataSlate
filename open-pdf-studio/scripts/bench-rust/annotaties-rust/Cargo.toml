@@ -17,5 +17,5 @@ publish = false
 
 [dependencies]
 # Dezelfde lopdf-lijn als de app en de PDFium-worker (MIT).
-lopdf = { version = "=0.34.0", default-features = false, features = ["nom_parser"] }
+lopdf = { version = "=0.47.0", default-features = false, features = ["nom_parser"] }
 serde_json = "1"
