@@ -1,4 +1,4 @@
-"""Exceptions raised by the HB PDF Studio client."""
+"""Exceptions raised by the HB DataSlate client."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ class OpenPdfStudioError(Exception):
 
 
 class AppNotFoundError(OpenPdfStudioError):
-    """No HB PDF Studio executable was found to launch."""
+    """No HB DataSlate executable was found to launch."""
 
 
 class AppLaunchError(OpenPdfStudioError):

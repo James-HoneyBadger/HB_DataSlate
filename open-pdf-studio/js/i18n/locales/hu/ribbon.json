@@ -460,7 +460,7 @@
     "extensionsTitle": "Bővítmények kezelése",
     "extensions": "Bővítmények",
     "information": "Információ",
-    "aboutTitle": "A HB PDF Studio névjegye",
+    "aboutTitle": "A HB DataSlate névjegye",
     "about": "Névjegy",
     "whatsNewTitle": "A verzió újdonságai",
     "whatsNew": "Újdonságok",
@@ -477,7 +477,7 @@
     "fileAssociation": "Fájltársítás",
     "setDefaultPdf": "Alapértelmezett PDF alkalmazás beállítása",
     "fileAssociations": "Fájltársítások",
-    "previousVersionTitle": "Az HB PDF Studio előző verziójának telepítése",
+    "previousVersionTitle": "Az HB DataSlate előző verziójának telepítése",
     "previousVersion": "Előző verzió"
   },
   "format": {

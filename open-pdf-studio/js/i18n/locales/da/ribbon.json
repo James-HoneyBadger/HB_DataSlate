@@ -460,7 +460,7 @@
     "extensionsTitle": "Administrer udvidelser",
     "extensions": "Udvidelser",
     "information": "Information",
-    "aboutTitle": "Om HB PDF Studio",
+    "aboutTitle": "Om HB DataSlate",
     "about": "Om",
     "whatsNewTitle": "Nyheder i denne version",
     "whatsNew": "Nyheder",
@@ -477,7 +477,7 @@
     "fileAssociation": "Filtilknytning",
     "setDefaultPdf": "Angiv standard PDF-program",
     "fileAssociations": "Filtilknytninger",
-    "previousVersionTitle": "Installér den forrige version af HB PDF Studio",
+    "previousVersionTitle": "Installér den forrige version af HB DataSlate",
     "previousVersion": "Forrige version"
   },
   "format": {

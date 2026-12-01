@@ -165,6 +165,6 @@ workflows and the OCR checksums with `ocr-runtime.mjs`.
   does not ship (it has `lpr` only), so the printer list stays empty in the
   Flatpak until printing uses libcups or the print portal, or the manifest
   builds the CUPS client tools.
-- **Default PDF app**: the "make HB PDF Studio the default" check uses
+- **Default PDF app**: the "make HB DataSlate the default" check uses
   `xdg-mime`, which is not in the runtime; in a Flatpak the desktop's own
   settings set the default application.

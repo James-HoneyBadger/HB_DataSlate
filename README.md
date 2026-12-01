@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# HB PDF Studio
+# HB DataSlate
 
 **A free, open-source PDF editor for people who work with drawings: markup, measuring to scale, revision compare and CAD import, with a Linux AArch64 desktop app.**
 
@@ -18,7 +18,7 @@
 
 </div>
 
-HB PDF Studio is a PDF editor for architects, engineers, contractors and everyone else who reviews drawings and documents. You mark up, measure with the scale the drawing carries, compare revisions, place symbols, count quantities and organise pages, with no subscription, account or watermark.
+HB DataSlate is a PDF editor for architects, engineers, contractors and everyone else who reviews drawings and documents. You mark up, measure with the scale the drawing carries, compare revisions, place symbols, count quantities and organise pages, with no subscription, account or watermark.
 
 The desktop app supports Linux on AArch64 only. It brings what needs your computer: printing, OCR, DWG and DXF import and export, digital signatures and a local AI connection (MCP).
 
@@ -170,8 +170,8 @@ Requires Node.js 22, Rust stable, CMake and a C/C++ toolchain, plus the WebKitGT
 
 Versions follow the OpenAEC scheme `YYYY.W.N`: year, ISO week without a leading zero, and a number within the week that starts at 0, such as `2026.44.8`.
 
-HB PDF Studio is part of the [OpenAEC Foundation](https://github.com/OpenAEC-Foundation) family of apps.
+HB DataSlate is part of the [OpenAEC Foundation](https://github.com/OpenAEC-Foundation) family of apps.
 
 ## License
 
-HB PDF Studio is licensed under the [GNU Lesser General Public License v3.0 or later](LICENSE.md). The LGPL builds on the [GNU General Public License v3.0](GPL-3.0.txt), whose text ships alongside it. [LICENSING.md](LICENSING.md) explains what that means in plain language, lists the licence of every component and of the third-party components the app ships with, and answers the AGPL question around the MuPDF dependency.
+HB DataSlate is licensed under the [GNU Lesser General Public License v3.0 or later](LICENSE.md). The LGPL builds on the [GNU General Public License v3.0](GPL-3.0.txt), whose text ships alongside it. [LICENSING.md](LICENSING.md) explains what that means in plain language, lists the licence of every component and of the third-party components the app ships with, and answers the AGPL question around the MuPDF dependency.

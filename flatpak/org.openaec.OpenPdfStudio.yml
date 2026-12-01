@@ -85,7 +85,7 @@ modules:
       # <prefix>/lib/<productName>.
       - |
         set -e
-        res="${FLATPAK_DEST}/lib/HB PDF Studio"
+        res="${FLATPAK_DEST}/lib/HB DataSlate"
         install -Dm644 open-pdf-studio/src-tauri/binaries/linux-arm64/libpdfium.so "$res/libpdfium.so"
         install -Dm644 open-pdf-studio/src-tauri/icons/file-icon.ico "$res/file-icon.ico"
         for dir in kaders onderhoeken tessdata fonts; do

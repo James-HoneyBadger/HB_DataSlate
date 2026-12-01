@@ -2,7 +2,7 @@ fn main() {
     let target = std::env::var("TARGET").expect("Cargo must provide the target triple");
     match target.as_str() {
         "aarch64-unknown-linux-gnu" => copy_pdfium_worker(&target),
-        _ => panic!("HB PDF Studio desktop builds only support Linux AArch64 (target: {target})"),
+        _ => panic!("HB DataSlate desktop builds only support Linux AArch64 (target: {target})"),
     }
 
     for dir in ["resources/tessdata", "resources/fonts"] {
