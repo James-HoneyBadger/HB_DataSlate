@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# HB PDF Studio
+# HB DataSlate
 
 **Een gratis, open-source PDF-editor voor wie met tekeningen werkt: markeren, meten op schaal, revisies vergelijken en CAD inlezen, met een Linux AArch64-desktopapp.**
 
@@ -18,7 +18,7 @@
 
 </div>
 
-HB PDF Studio is een PDF-editor voor architecten, constructeurs, aannemers en iedereen die tekeningen en documenten controleert. Je markeert, meet met de schaal die de tekening meedraagt, vergelijkt revisies, plaatst symbolen, telt hoeveelheden en ordent pagina's, zonder abonnement, account of watermerk.
+HB DataSlate is een PDF-editor voor architecten, constructeurs, aannemers en iedereen die tekeningen en documenten controleert. Je markeert, meet met de schaal die de tekening meedraagt, vergelijkt revisies, plaatst symbolen, telt hoeveelheden en ordent pagina's, zonder abonnement, account of watermerk.
 
 De desktop-app ondersteunt alleen Linux op AArch64. Hij voegt toe wat je computer nodig heeft: afdrukken, OCR, DWG- en DXF-import en -export, digitale handtekeningen en een lokale AI-koppeling (MCP).
 
@@ -149,8 +149,8 @@ Vereist Node.js 22, Rust stable, CMake en een C/C++-toolchain, plus de WebKitGTK
 
 Versies volgen het OpenAEC-schema `JJJJ.W.N`: jaar, ISO-week zonder voorloopnul, en een volgnummer binnen de week dat bij 0 begint, zoals `2026.44.8`.
 
-HB PDF Studio hoort bij de familie van apps van de [OpenAEC Foundation](https://github.com/OpenAEC-Foundation).
+HB DataSlate hoort bij de familie van apps van de [OpenAEC Foundation](https://github.com/OpenAEC-Foundation).
 
 ## Licentie
 
-HB PDF Studio valt onder de [GNU Lesser General Public License v3.0 of later](LICENSE.md). De LGPL bouwt voort op de [GNU General Public License v3.0](GPL-3.0.txt), waarvan de tekst erbij zit. [LICENSING.md](LICENSING.md) legt in gewone taal uit wat dat betekent, noemt de licentie van elk onderdeel en van de onderdelen van derden die de app meelevert, en beantwoordt de AGPL-vraag rond de MuPDF-afhankelijkheid.
+HB DataSlate valt onder de [GNU Lesser General Public License v3.0 of later](LICENSE.md). De LGPL bouwt voort op de [GNU General Public License v3.0](GPL-3.0.txt), waarvan de tekst erbij zit. [LICENSING.md](LICENSING.md) legt in gewone taal uit wat dat betekent, noemt de licentie van elk onderdeel en van de onderdelen van derden die de app meelevert, en beantwoordt de AGPL-vraag rond de MuPDF-afhankelijkheid.

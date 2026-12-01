@@ -460,7 +460,7 @@
     "extensionsTitle": "Erweiterungen verwalten",
     "extensions": "Erweiterungen",
     "information": "Informationen",
-    "aboutTitle": "Über HB PDF Studio",
+    "aboutTitle": "Über HB DataSlate",
     "about": "Über",
     "whatsNewTitle": "Neuigkeiten in dieser Version",
     "whatsNew": "Neuigkeiten",
@@ -477,7 +477,7 @@
     "fileAssociation": "Dateizuordnung",
     "setDefaultPdf": "Standard-PDF-Anwendung festlegen",
     "fileAssociations": "Dateizuordnungen",
-    "previousVersionTitle": "Die vorherige Version von HB PDF Studio installieren",
+    "previousVersionTitle": "Die vorherige Version von HB DataSlate installieren",
     "previousVersion": "Vorherige Version"
   },
   "format": {

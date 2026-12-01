@@ -1,8 +1,8 @@
-# HB PDF Studio in OpenAEC Linux
+# HB DataSlate in OpenAEC Linux
 
 OpenAEC Linux is the container image of the OpenAEC SuperCloud: every user gets
 their own Linux environment on the server, with the Linux builds of all OpenAEC
-tools, streamed to the browser. HB PDF Studio runs there as a normal Linux
+tools, streamed to the browser. HB DataSlate runs there as a normal Linux
 program from the release AppImage (issue #863, shared rules in
 OpenAEC-Blueprint#61). The SuperCloud builds the image and pins the release;
 this repository only ships the AppImage.

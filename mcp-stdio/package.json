@@ -3,7 +3,7 @@
   "version": "2026.47.0",
   "private": true,
   "type": "module",
-  "description": "Thin stdio↔HTTP bridge that exposes HB PDF Studio's in-app MCP server (PDF tools) to Claude Desktop / Claude Code.",
+  "description": "Thin stdio↔HTTP bridge that exposes HB DataSlate's in-app MCP server (PDF tools) to Claude Desktop / Claude Code.",
   "bin": {
     "open-pdf-studio-mcp": "server.mjs"
   },

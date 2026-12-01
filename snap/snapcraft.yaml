@@ -3,7 +3,7 @@ base: core24
 version: '2026.47.0'
 summary: Free, open-source PDF editor for drawings and documents
 description: |
-  HB PDF Studio is a free, open-source PDF editor and annotator for people
+  HB DataSlate is a free, open-source PDF editor and annotator for people
   who work with drawings and documents every day: architects, engineers,
   contractors, and anyone who needs solid tools without a subscription.
 
@@ -54,7 +54,7 @@ description: |
   and no telemetry, no data collection and no subscriptions.
 
   Built with Tauri and web technologies for a fast, lightweight, native desktop experience.
-title: HB PDF Studio
+title: HB DataSlate
 icon: snap/gui/open-pdf-studio.png
 license: LGPL-3.0-or-later
 contact: https://impertio.nl/
@@ -113,7 +113,7 @@ parts:
       mkdir -p $CRAFT_PART_INSTALL/usr/share/applications
       cat > $CRAFT_PART_INSTALL/usr/share/applications/open-pdf-studio.desktop << 'EOF'
       [Desktop Entry]
-      Name=HB PDF Studio
+      Name=HB DataSlate
       Comment=Free, open-source PDF annotation editor
       Exec=open-pdf-studio %F
       Icon=${SNAP}/usr/share/icons/hicolor/512x512/apps/open-pdf-studio.png

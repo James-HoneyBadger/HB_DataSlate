@@ -73,7 +73,7 @@ jobs:
               owner: context.repo.owner,
               repo: context.repo.repo,
               tag_name: version,
-              name: `HB PDF Studio ${version}`,
+              name: `HB DataSlate ${version}`,
               // Tweetalige body: de "## 🇳🇱 Nederlands" / "## 🇬🇧 English"
               // markers worden door de in-app "Wat is nieuw"-dialog geparsed
               // (js/help/release-notes.js) zodat de NL-tab echte Nederlandse

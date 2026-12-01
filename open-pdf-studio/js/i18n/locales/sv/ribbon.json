@@ -460,7 +460,7 @@
     "extensionsTitle": "Hantera tillägg",
     "extensions": "Tillägg",
     "information": "Information",
-    "aboutTitle": "Om HB PDF Studio",
+    "aboutTitle": "Om HB DataSlate",
     "about": "Om",
     "whatsNewTitle": "Nyheter i den här versionen",
     "whatsNew": "Nyheter",
@@ -477,7 +477,7 @@
     "fileAssociation": "Filassociation",
     "setDefaultPdf": "Ange standard-PDF-program",
     "fileAssociations": "Filassociationer",
-    "previousVersionTitle": "Installera föregående version av HB PDF Studio",
+    "previousVersionTitle": "Installera föregående version av HB DataSlate",
     "previousVersion": "Föregående version"
   },
   "format": {

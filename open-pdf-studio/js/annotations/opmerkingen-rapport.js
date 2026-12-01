@@ -129,8 +129,8 @@ export async function bouwOpmerkingenRapport(invoer) {
 
   const pdf = await PDFDocument.create();
   pdf.setTitle(labels.titel);
-  pdf.setCreator('HB PDF Studio');
-  pdf.setProducer('HB PDF Studio');
+  pdf.setCreator('HB DataSlate');
+  pdf.setProducer('HB DataSlate');
 
   let fonts = null;
   if (invoer && invoer.kiesFonts) {

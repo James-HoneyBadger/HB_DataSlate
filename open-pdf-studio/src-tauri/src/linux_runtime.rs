@@ -278,7 +278,7 @@ mod tests {
 
         assert_eq!(
             packaged_gio_module_dir(
-                Some(OsStr::new("HB PDF Studio_2026.46.3_aarch64.AppImage")),
+                Some(OsStr::new("HB DataSlate_2026.46.3_aarch64.AppImage")),
                 Some(app_dir.as_os_str()),
                 None,
                 Some(extra_modules.as_os_str()),
@@ -324,7 +324,7 @@ mod tests {
 
         assert_eq!(
             packaged_gio_module_dir(
-                Some(OsStr::new("HB PDF Studio_2026.46.3_aarch64.AppImage")),
+                Some(OsStr::new("HB DataSlate_2026.46.3_aarch64.AppImage")),
                 Some(app_dir.as_os_str()),
                 Some(OsStr::new("custom-gio-modules")),
                 Some(packaged_modules.as_os_str()),
@@ -348,7 +348,7 @@ mod tests {
         );
         assert_eq!(
             packaged_gio_module_dir(
-                Some(OsStr::new("HB PDF Studio_2026.46.3_aarch64.AppImage")),
+                Some(OsStr::new("HB DataSlate_2026.46.3_aarch64.AppImage")),
                 Some(OsStr::new("app-image-root")),
                 None,
                 Some(OsStr::new("host-gio-modules")),

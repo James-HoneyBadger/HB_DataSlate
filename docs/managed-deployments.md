@@ -4,7 +4,7 @@ When the app runs in a centrally managed environment, such as one container per
 user, start it with the environment variable `OPENAEC_BEHEERD=1` (`true`, `yes`
 and `on` work too). The app then starts without one-time prompts:
 
-- no "make HB PDF Studio the default PDF app" bar (and no registry or
+- no "make HB DataSlate the default PDF app" bar (and no registry or
   `xdg-mime` lookup for it);
 - no "What's new" dialog after an update, and no request for the release notes;
 - no update check or update dialog; *Check for Updates* and *Previous version*

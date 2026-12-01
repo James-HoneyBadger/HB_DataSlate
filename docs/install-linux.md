@@ -114,7 +114,7 @@ these crashes.
 
 **Smooth scrolling.** WebKitGTK animates scrolling by default (the WebKitGTK
 setting `enable-smooth-scrolling`): the page keeps gliding after the mouse
-wheel stops. HB PDF Studio turns this off in every window, together with its
+wheel stops. HB DataSlate turns this off in every window, together with its
 own wheel and jump animations, unless *Preferences > Behavior > Smooth
 scrolling* is on. The setting is applied when a window opens and again when
 you change the preference; if a WebKitGTK version does not pick up the change

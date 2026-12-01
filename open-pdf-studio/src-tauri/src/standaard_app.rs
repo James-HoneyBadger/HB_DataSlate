@@ -1,4 +1,4 @@
-//! Of HB PDF Studio de standaard-app voor .pdf is: de desktop-id die
+//! Of HB DataSlate de standaard-app voor .pdf is: de desktop-id die
 //! `xdg-mime query default application/pdf` noemt, en wat de app kan als die
 //! vraag niet te stellen is (Flatpak, Snap, geen xdg-utils).
 //! `StandaardAppStatus` zegt het de JS-kant, die dan uitleg toont in plaats
@@ -9,7 +9,7 @@ use serde::Serialize;
 /// The .desktop ids this app is installed under: the .deb/.rpm/AppImage
 /// bundle (productName), the Snap and older builds, and the Flatpak app id.
 pub const EIGEN_DESKTOP_IDS: &[&str] = &[
-    "HB PDF Studio.desktop",
+    "HB DataSlate.desktop",
     "Open PDF Studio.desktop",
     "open-pdf-studio.desktop",
     "open-pdf-studio_open-pdf-studio.desktop",
@@ -70,7 +70,7 @@ mod tests {
 
     #[test]
     fn eigen_desktop_ids() {
-        assert!(is_onze_desktop_id("HB PDF Studio.desktop\n"));
+        assert!(is_onze_desktop_id("HB DataSlate.desktop\n"));
         assert!(is_onze_desktop_id("Open PDF Studio.desktop"));
         assert!(is_onze_desktop_id("org.openaec.OpenPdfStudio.desktop"));
         assert!(is_onze_desktop_id("open-pdf-studio_open-pdf-studio.desktop"));
@@ -83,7 +83,7 @@ mod tests {
         // Flatpak/Snap: niet na te gaan, niet te zetten; uitleg via reason.
         for s in ["flatpak", "snap"] {
             assert_eq!(
-                linux_status(Some(s), Some("HB PDF Studio.desktop")),
+                linux_status(Some(s), Some("HB DataSlate.desktop")),
                 StandaardAppStatus { is_default: None, current: None, can_set: false, reason: Some(s) }
             );
         }

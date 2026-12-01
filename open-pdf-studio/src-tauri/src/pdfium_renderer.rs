@@ -1,4 +1,4 @@
-//! PDFium rendering integration for HB PDF Studio.
+//! PDFium rendering integration for HB DataSlate.
 //!
 //! Wraps the `pdfium-render` crate with the bindings we need for
 //! `render_pdf_page` and `render_thumbnail` Tauri commands. Owns a

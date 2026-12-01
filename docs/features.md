@@ -1,6 +1,6 @@
 # Features
 
-The full list of what HB PDF Studio does. The [README](../README.md) gives the
+The full list of what HB DataSlate does. The [README](../README.md) gives the
 overview; this page has the detail. Features marked *desktop* need a computer:
 they are not available where the interface runs without the Tauri shell (the
 list of those is in `open-pdf-studio/js/core/webfuncties.js`).
