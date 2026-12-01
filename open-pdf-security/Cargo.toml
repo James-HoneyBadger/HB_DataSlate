@@ -8,11 +8,11 @@ publish = false
 
 [dependencies]
 # Zelfde lopdf-lijn als de app-crate en open-pdf-render: één versie in de lock.
-lopdf = "0.34"
+lopdf = "0.47"
 aes = "0.8"
 cbc = { version = "0.1", features = ["alloc", "zeroize"] }
 sha2 = "0.10"
-rand = "0.8"
+rand = "0.10"
 stringprep = "0.1"
 unicode-normalization = "0.1"
 zeroize = "1"
