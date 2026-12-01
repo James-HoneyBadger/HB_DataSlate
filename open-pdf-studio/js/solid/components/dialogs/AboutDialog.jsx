@@ -27,7 +27,7 @@ export default function AboutDialog() {
       <div class="bs-about-panel">
         <div class="bs-about-app">
           <div class="bs-about-logo">
-            <img src={appIcoon} alt="HB PDF Studio" />
+            <img src={appIcoon} alt="HB DataSlate" />
           </div>
           <div class="bs-about-app-info">
             <h1 class="bs-about-app-name">{t('aboutPanel.appName')}</h1>
